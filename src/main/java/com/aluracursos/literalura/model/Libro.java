@@ -76,7 +76,7 @@ public class Libro {
 
         return String.format(
                 "📖 Título: %s | Autor: %s | Año: %s | Idioma: %s",
-                titulo != null ? titulo : "Desconocido",
+                titulo != null ? titulo : "",
                 autorNombre,
                 anio,
                 idiomaStr

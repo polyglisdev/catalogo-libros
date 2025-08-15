@@ -48,7 +48,7 @@ public class Autor {
 
     @Override
     public String toString() {
-        String nacimiento = (anioNacimiento != null) ? anioNacimiento.toString() : "???";
+        String nacimiento = (anioNacimiento != null) ? anioNacimiento.toString() : "";
         String fallecimiento = (anioFallecimiento != null) ? anioFallecimiento.toString() : "vivo";
         return nombre + " (" + nacimiento + " - " + fallecimiento + ")";
     }

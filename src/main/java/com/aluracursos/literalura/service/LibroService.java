@@ -88,7 +88,7 @@ public class LibroService {
             System.out.println("❌ Error: Por favor, ingrese un año válido (un número entero).");
             return;
         }
-
+//
         List<Autor> autores = autorRepository.findByAnioNacimientoLessThanEqualAndAnioFallecimientoGreaterThanEqualOrAnioFallecimientoIsNull(anio, anio);
 
         if (autores.isEmpty()) {

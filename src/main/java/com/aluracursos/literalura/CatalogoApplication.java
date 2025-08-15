@@ -40,7 +40,7 @@ public class CatalogoApplication implements CommandLineRunner {
             } catch (InputMismatchException e) {
                 System.out.println("❌ Opción inválida. Por favor, ingrese un número.");
                 scanner.nextLine(); // limpiar buffer en caso de error
-                opcion = -1; // para que el bucle continúe
+                opcion = -1; // para que el bucle continúe a pesar del error
             }
 
             switch (opcion) {
