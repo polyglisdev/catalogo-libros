@@ -1,0 +1,19 @@
+# Maven
+target/
+.mvn/
+pom.xml.tag
+pom.xml.versionsBackup
+pom.xml.releaseBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+build/
+# IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+# OS
+.DS_Store
+Thumbs.db
