@@ -94,7 +94,7 @@ public class LibroService {
         if (autores.isEmpty()) {
             System.out.println("❌ No se encontraron autores vivos en ese año.");
         } else {
-            System.out.println("📜 Autores vivos en " + anio + ":");
+            System.out.println("📜 Autor@s viv@s en " + anio + ":");
             autores.forEach(System.out::println);
         }
     }
