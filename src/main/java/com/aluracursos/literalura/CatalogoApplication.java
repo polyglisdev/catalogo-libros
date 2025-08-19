@@ -50,7 +50,7 @@ public class CatalogoApplication implements CommandLineRunner {
                 case 4 -> libroService.listarAutores();
                 case 5 -> libroService.listarLibrosPorIdioma(scanner);
                 case 6 -> libroService.listarAutoresVivosPorAnio(scanner);
-                case 0 -> System.out.println("¡Hasta pronto!");
+                case 0 -> System.out.println("¡Hasta pronto, que tengas una agradable lectura");
                 default -> {
                     if (opcion != -1) {
                         System.out.println("❌ Opción inválida. Intente de nuevo.");
